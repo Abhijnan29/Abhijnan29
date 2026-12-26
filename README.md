@@ -1,72 +1,137 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/rtBHc2p/hello-world.gif" alt="hello-world" height="450" width="1500" border="0"></a>
-<!--<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira&width=435&lines=Hello,+I'm+Abhijnan+Gupta,+blending+my+passion+for+technology+and +innovation...." alt="Typing SVG" /></a>-->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&duration=8000&pause=1000&width=900&lines=Tech-savvy,+innovative,+Abhijnan.)](https://git.io/typing-svg)
-<br>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abhijnan29&label=Profile%20views&color=0e75b6&style=flat" alt="abhijnan29" /> </p>
+<!-- Profile README - Abhijnan Gupta -->
 
-<br>
-<br>
+<div align="center">
 
-# 💫 About Me:
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-<br>
-<br>
-<br>
+# Hi, I'm Abhijnan Gupta 👋
 
-🔭 I’m currently working on Angular, Typescript<br>🌱 I’m currently learning Angular, .Net, SQL Server, Azure <br>💬 Ask
-me about Full Stack Development<br>👯 I’m looking to collaborate on working effectively to achieve common goals in software development <br>📫 How to reach me abhijnan2002@gmail.com<br>
+### Software Developer | Angular | TypeScript | Python | Flask
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+Building practical software solutions through clean code, continuous learning, and problem-solving.
 
-# 🔗 Connect with me :
-<p align="left">
-<a href="https://linkedin.com/in/abhijnan-gupta-6b1835227" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhijnan-gupta-6b1835227" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/abhijnan2002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="abhijnan2002" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/abhijnan2002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="abhijnan2002" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/abhijnan2002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="abhijnan2002" height="30" width="40" /></a>
-</p>
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Frontend+Development+%7C+Angular;Backend+Development+%7C+Python+%26+Flask;REST+APIs+%7C+Database+Management;Always+Learning.+Always+Building." alt="Typing SVG" />
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-<br>
+![Profile Views](https://komarev.com/ghpvc/?username=Abhijnan29&label=Profile%20Views&color=blue&style=flat)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Abhijnan29&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Abhijnan29&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhijnan29&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-<br>
-
-## 🏆 GitHub Trophies
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Abhijnan29&theme=gruvbox" alt="abhijnan29" /></a> </p>
-<br>
-
-## ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-<br>
-
-## 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Abhijnan29&limit=5&theme=dark&combine_all_yearly_contributions=true)
-<br>
+</div>
 
 ---
-<!--[![](https://visitcount.itsvg.in/api?id=Abhijnan29&icon=0&color=0)](https://visitcount.itsvg.in)-->
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhijnan29&bg_color=12111d&color=ffffff&line=1055e0&point=00ff11&area=true&hide_border=true" alt="contribution-graph" width="100%">
+## 👨‍💻 About Me
 
-[![An image of @abhijnan29's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/abhijnan29)](https://holopin.io/@abhijnan29)
+- Software Developer at **Tata Consultancy Services (TCS)**.
+- Working with **Angular, TypeScript, and Azure Table Storage**.
+- Building backend applications using **Python, Flask, and PostgreSQL**.
+- Interested in full-stack development, REST API development, and database management.
+- Experienced in developing web applications, implementing features, debugging, and resolving software issues.
+- Continuously improving my problem-solving skills through Java and Data Structures & Algorithms.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+💡 I enjoy transforming ideas into practical applications and exploring technologies that help build scalable and maintainable software.
 
+---
 
+## 🚀 Featured Project
 
+### 🎫 Ticket Management System
 
-<!--[![Abhijnan29's GitHub | Stats](https://stats.quine.sh/Abhijnan29/github?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=Abhijnan29)-->
+A web-based ticket management application developed using Python and Flask.
 
+**Key Features**
+- User registration and authentication.
+- Role-based access control.
+- Ticket creation and management.
+- Admin dashboard and ticket status management.
+- Work notes and ticket updates.
+- PostgreSQL database integration.
+
+**Technologies:** Python | Flask | Flask-SQLAlchemy | PostgreSQL | HTML | CSS | Bootstrap
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Frontend Development
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Backend Development
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+
+### Database & Cloud
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Java and Data Structures & Algorithms.
+- Spring Boot and backend application development.
+- REST API design and implementation.
+- Database design and optimization.
+- Cloud technologies and Azure services.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Abhijnan29&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhijnan29&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="60%" src="https://streak-stats.demolab.com?user=Abhijnan29&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/abhijnan-gupta-6b1835227">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:abhijnan2002@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://leetcode.com/abhijnan2002">
+<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+<a href="https://www.hackerrank.com/abhijnan2002">
+<img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+</a>
+<a href="https://auth.geeksforgeeks.org/user/abhijnan2002">
+<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### "Great software is built through continuous learning and consistent improvement."
+
+⭐ Thanks for visiting my profile!
+
+</div>
